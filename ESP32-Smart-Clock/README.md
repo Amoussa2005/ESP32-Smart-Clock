@@ -101,4 +101,4 @@ Libraries (ESPAsyncWebServer and AsyncTCP) are installed automatically by Platfo
 
 ## Author
 
-**Ali Moussa**, Electrical Engineering student, Lebanese University
+**Ali Moussa**, Electrical and Electronics Engineering student
